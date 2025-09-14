@@ -1,0 +1,15 @@
+[2025-09-14T12:10:32.067+0000] {processor.py:186} INFO - Started process (PID=3081) to work on /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/medallion.py
+[2025-09-14T12:10:32.068+0000] {processor.py:914} INFO - Processing file /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/medallion.py for tasks to queue
+[2025-09-14T12:10:32.069+0000] {logging_mixin.py:190} INFO - [2025-09-14T12:10:32.069+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/medallion.py
+[2025-09-14T12:10:32.081+0000] {processor.py:925} INFO - DAG(s) 'bronze_layer_ingestion' retrieved from /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/medallion.py
+[2025-09-14T12:10:32.196+0000] {logging_mixin.py:190} INFO - [2025-09-14T12:10:32.195+0000] {override.py:1912} INFO - Created Permission View: can delete on DAG:bronze_layer_ingestion
+[2025-09-14T12:10:32.200+0000] {logging_mixin.py:190} INFO - [2025-09-14T12:10:32.199+0000] {override.py:1912} INFO - Created Permission View: can edit on DAG:bronze_layer_ingestion
+[2025-09-14T12:10:32.201+0000] {logging_mixin.py:190} INFO - [2025-09-14T12:10:32.201+0000] {override.py:1912} INFO - Created Permission View: can read on DAG:bronze_layer_ingestion
+[2025-09-14T12:10:32.204+0000] {logging_mixin.py:190} INFO - [2025-09-14T12:10:32.204+0000] {override.py:1912} INFO - Created Permission View: can create on DAG Run:bronze_layer_ingestion
+[2025-09-14T12:10:32.205+0000] {logging_mixin.py:190} INFO - [2025-09-14T12:10:32.205+0000] {override.py:1912} INFO - Created Permission View: can delete on DAG Run:bronze_layer_ingestion
+[2025-09-14T12:10:32.207+0000] {logging_mixin.py:190} INFO - [2025-09-14T12:10:32.207+0000] {override.py:1912} INFO - Created Permission View: menu access on DAG Run:bronze_layer_ingestion
+[2025-09-14T12:10:32.209+0000] {logging_mixin.py:190} INFO - [2025-09-14T12:10:32.209+0000] {override.py:1912} INFO - Created Permission View: can read on DAG Run:bronze_layer_ingestion
+[2025-09-14T12:10:32.210+0000] {logging_mixin.py:190} INFO - [2025-09-14T12:10:32.209+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-14T12:10:32.216+0000] {logging_mixin.py:190} INFO - [2025-09-14T12:10:32.216+0000] {dag.py:3262} INFO - Creating ORM DAG for bronze_layer_ingestion
+[2025-09-14T12:10:32.217+0000] {logging_mixin.py:190} INFO - [2025-09-14T12:10:32.217+0000] {dag.py:4180} INFO - Setting next_dagrun for bronze_layer_ingestion to None, run_after=None
+[2025-09-14T12:10:32.223+0000] {processor.py:208} INFO - Processing /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/medallion.py took 0.162 seconds

@@ -1,0 +1,26 @@
+{
+  "total_rows": 10000,
+  "single_file": true,
+  "filename": "azerbaijani_banking_transactions.csv",
+  "columns": 17,
+  "column_names": [
+    "transaction_id",
+    "customer_name",
+    "customer_fin",
+    "card_number",
+    "card_type",
+    "iban",
+    "transaction_amount",
+    "currency",
+    "conversion_rate",
+    "transaction_date",
+    "transaction_time",
+    "transaction_type",
+    "merchant_category",
+    "transaction_status",
+    "channel",
+    "city",
+    "is_international"
+  ],
+  "generation_date": "2025-09-14T15:41:24.918313"
+}
