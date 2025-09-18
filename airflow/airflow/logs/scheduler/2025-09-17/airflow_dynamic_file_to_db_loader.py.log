@@ -1,0 +1,539 @@
+[2025-09-17T00:03:17.536+0000] {processor.py:186} INFO - Started process (PID=10687) to work on /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py
+[2025-09-17T00:03:17.536+0000] {processor.py:914} INFO - Processing file /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py for tasks to queue
+[2025-09-17T00:03:17.537+0000] {logging_mixin.py:190} INFO - [2025-09-17T00:03:17.537+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py
+[2025-09-17T00:03:17.545+0000] {processor.py:925} INFO - DAG(s) 'DYNAMIC_FILE_TO_DB_LOADER' retrieved from /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py
+[2025-09-17T00:03:17.557+0000] {logging_mixin.py:190} INFO - [2025-09-17T00:03:17.557+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-17T00:03:17.565+0000] {logging_mixin.py:190} INFO - [2025-09-17T00:03:17.565+0000] {dag.py:4180} INFO - Setting next_dagrun for DYNAMIC_FILE_TO_DB_LOADER to 2025-09-16 12:40:00+00:00, run_after=2025-09-17 00:00:00+00:00
+[2025-09-17T00:03:17.572+0000] {processor.py:208} INFO - Processing /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py took 0.039 seconds
+[2025-09-17T01:16:18.520+0000] {processor.py:186} INFO - Started process (PID=10708) to work on /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py
+[2025-09-17T01:16:18.520+0000] {processor.py:914} INFO - Processing file /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py for tasks to queue
+[2025-09-17T01:16:18.521+0000] {logging_mixin.py:190} INFO - [2025-09-17T01:16:18.521+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py
+[2025-09-17T01:16:18.529+0000] {processor.py:925} INFO - DAG(s) 'DYNAMIC_FILE_TO_DB_LOADER' retrieved from /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py
+[2025-09-17T01:16:18.541+0000] {logging_mixin.py:190} INFO - [2025-09-17T01:16:18.541+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-17T01:16:18.549+0000] {logging_mixin.py:190} INFO - [2025-09-17T01:16:18.549+0000] {dag.py:4180} INFO - Setting next_dagrun for DYNAMIC_FILE_TO_DB_LOADER to 2025-09-17 00:40:00+00:00, run_after=2025-09-17 01:00:00+00:00
+[2025-09-17T01:16:18.555+0000] {processor.py:208} INFO - Processing /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py took 0.038 seconds
+[2025-09-17T02:05:03.204+0000] {processor.py:186} INFO - Started process (PID=10729) to work on /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py
+[2025-09-17T02:05:03.204+0000] {processor.py:914} INFO - Processing file /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py for tasks to queue
+[2025-09-17T02:05:03.206+0000] {logging_mixin.py:190} INFO - [2025-09-17T02:05:03.206+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py
+[2025-09-17T02:05:03.216+0000] {processor.py:925} INFO - DAG(s) 'DYNAMIC_FILE_TO_DB_LOADER' retrieved from /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py
+[2025-09-17T02:05:03.228+0000] {logging_mixin.py:190} INFO - [2025-09-17T02:05:03.228+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-17T02:05:03.237+0000] {logging_mixin.py:190} INFO - [2025-09-17T02:05:03.236+0000] {dag.py:4180} INFO - Setting next_dagrun for DYNAMIC_FILE_TO_DB_LOADER to 2025-09-17 01:40:00+00:00, run_after=2025-09-17 02:00:00+00:00
+[2025-09-17T02:05:03.242+0000] {processor.py:208} INFO - Processing /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py took 0.042 seconds
+[2025-09-17T02:22:11.573+0000] {processor.py:186} INFO - Started process (PID=10750) to work on /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py
+[2025-09-17T02:22:11.573+0000] {processor.py:914} INFO - Processing file /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py for tasks to queue
+[2025-09-17T02:22:11.575+0000] {logging_mixin.py:190} INFO - [2025-09-17T02:22:11.574+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py
+[2025-09-17T02:22:11.585+0000] {processor.py:925} INFO - DAG(s) 'DYNAMIC_FILE_TO_DB_LOADER' retrieved from /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py
+[2025-09-17T02:22:11.598+0000] {logging_mixin.py:190} INFO - [2025-09-17T02:22:11.598+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-17T02:22:11.606+0000] {logging_mixin.py:190} INFO - [2025-09-17T02:22:11.606+0000] {dag.py:4180} INFO - Setting next_dagrun for DYNAMIC_FILE_TO_DB_LOADER to 2025-09-17 02:00:00+00:00, run_after=2025-09-17 02:20:00+00:00
+[2025-09-17T02:22:11.612+0000] {processor.py:208} INFO - Processing /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py took 0.042 seconds
+[2025-09-17T02:22:42.085+0000] {processor.py:186} INFO - Started process (PID=10771) to work on /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py
+[2025-09-17T02:22:42.086+0000] {processor.py:914} INFO - Processing file /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py for tasks to queue
+[2025-09-17T02:22:42.087+0000] {logging_mixin.py:190} INFO - [2025-09-17T02:22:42.087+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py
+[2025-09-17T02:22:42.095+0000] {processor.py:925} INFO - DAG(s) 'DYNAMIC_FILE_TO_DB_LOADER' retrieved from /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py
+[2025-09-17T02:22:42.108+0000] {logging_mixin.py:190} INFO - [2025-09-17T02:22:42.108+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-17T02:22:42.117+0000] {logging_mixin.py:190} INFO - [2025-09-17T02:22:42.117+0000] {dag.py:4180} INFO - Setting next_dagrun for DYNAMIC_FILE_TO_DB_LOADER to 2025-09-17 02:00:00+00:00, run_after=2025-09-17 02:20:00+00:00
+[2025-09-17T02:22:42.123+0000] {processor.py:208} INFO - Processing /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py took 0.040 seconds
+[2025-09-17T02:23:12.711+0000] {processor.py:186} INFO - Started process (PID=10792) to work on /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py
+[2025-09-17T02:23:12.711+0000] {processor.py:914} INFO - Processing file /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py for tasks to queue
+[2025-09-17T02:23:12.712+0000] {logging_mixin.py:190} INFO - [2025-09-17T02:23:12.712+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py
+[2025-09-17T02:23:12.722+0000] {processor.py:925} INFO - DAG(s) 'DYNAMIC_FILE_TO_DB_LOADER' retrieved from /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py
+[2025-09-17T02:23:12.736+0000] {logging_mixin.py:190} INFO - [2025-09-17T02:23:12.736+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-17T02:23:12.745+0000] {logging_mixin.py:190} INFO - [2025-09-17T02:23:12.745+0000] {dag.py:4180} INFO - Setting next_dagrun for DYNAMIC_FILE_TO_DB_LOADER to 2025-09-17 02:00:00+00:00, run_after=2025-09-17 02:20:00+00:00
+[2025-09-17T02:23:12.752+0000] {processor.py:208} INFO - Processing /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py took 0.045 seconds
+[2025-09-17T02:23:43.254+0000] {processor.py:186} INFO - Started process (PID=10813) to work on /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py
+[2025-09-17T02:23:43.255+0000] {processor.py:914} INFO - Processing file /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py for tasks to queue
+[2025-09-17T02:23:43.256+0000] {logging_mixin.py:190} INFO - [2025-09-17T02:23:43.256+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py
+[2025-09-17T02:23:43.265+0000] {processor.py:925} INFO - DAG(s) 'DYNAMIC_FILE_TO_DB_LOADER' retrieved from /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py
+[2025-09-17T02:23:43.280+0000] {logging_mixin.py:190} INFO - [2025-09-17T02:23:43.280+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-17T02:23:43.289+0000] {logging_mixin.py:190} INFO - [2025-09-17T02:23:43.289+0000] {dag.py:4180} INFO - Setting next_dagrun for DYNAMIC_FILE_TO_DB_LOADER to 2025-09-17 02:00:00+00:00, run_after=2025-09-17 02:20:00+00:00
+[2025-09-17T02:23:43.296+0000] {processor.py:208} INFO - Processing /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py took 0.048 seconds
+[2025-09-17T02:24:13.755+0000] {processor.py:186} INFO - Started process (PID=10834) to work on /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py
+[2025-09-17T02:24:13.756+0000] {processor.py:914} INFO - Processing file /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py for tasks to queue
+[2025-09-17T02:24:13.757+0000] {logging_mixin.py:190} INFO - [2025-09-17T02:24:13.757+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py
+[2025-09-17T02:24:13.765+0000] {processor.py:925} INFO - DAG(s) 'DYNAMIC_FILE_TO_DB_LOADER' retrieved from /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py
+[2025-09-17T02:24:13.777+0000] {logging_mixin.py:190} INFO - [2025-09-17T02:24:13.777+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-17T02:24:13.785+0000] {logging_mixin.py:190} INFO - [2025-09-17T02:24:13.785+0000] {dag.py:4180} INFO - Setting next_dagrun for DYNAMIC_FILE_TO_DB_LOADER to 2025-09-17 02:00:00+00:00, run_after=2025-09-17 02:20:00+00:00
+[2025-09-17T02:24:13.792+0000] {processor.py:208} INFO - Processing /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py took 0.039 seconds
+[2025-09-17T02:24:44.267+0000] {processor.py:186} INFO - Started process (PID=10855) to work on /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py
+[2025-09-17T02:24:44.267+0000] {processor.py:914} INFO - Processing file /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py for tasks to queue
+[2025-09-17T02:24:44.268+0000] {logging_mixin.py:190} INFO - [2025-09-17T02:24:44.268+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py
+[2025-09-17T02:24:44.276+0000] {processor.py:925} INFO - DAG(s) 'DYNAMIC_FILE_TO_DB_LOADER' retrieved from /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py
+[2025-09-17T02:24:44.288+0000] {logging_mixin.py:190} INFO - [2025-09-17T02:24:44.288+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-17T02:24:44.297+0000] {logging_mixin.py:190} INFO - [2025-09-17T02:24:44.297+0000] {dag.py:4180} INFO - Setting next_dagrun for DYNAMIC_FILE_TO_DB_LOADER to 2025-09-17 02:00:00+00:00, run_after=2025-09-17 02:20:00+00:00
+[2025-09-17T02:24:44.303+0000] {processor.py:208} INFO - Processing /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py took 0.038 seconds
+[2025-09-17T02:25:14.827+0000] {processor.py:186} INFO - Started process (PID=10876) to work on /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py
+[2025-09-17T02:25:14.828+0000] {processor.py:914} INFO - Processing file /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py for tasks to queue
+[2025-09-17T02:25:14.829+0000] {logging_mixin.py:190} INFO - [2025-09-17T02:25:14.829+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py
+[2025-09-17T02:25:14.837+0000] {processor.py:925} INFO - DAG(s) 'DYNAMIC_FILE_TO_DB_LOADER' retrieved from /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py
+[2025-09-17T02:25:14.850+0000] {logging_mixin.py:190} INFO - [2025-09-17T02:25:14.850+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-17T02:25:14.858+0000] {logging_mixin.py:190} INFO - [2025-09-17T02:25:14.858+0000] {dag.py:4180} INFO - Setting next_dagrun for DYNAMIC_FILE_TO_DB_LOADER to 2025-09-17 02:00:00+00:00, run_after=2025-09-17 02:20:00+00:00
+[2025-09-17T02:25:14.866+0000] {processor.py:208} INFO - Processing /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py took 0.041 seconds
+[2025-09-17T02:25:45.351+0000] {processor.py:186} INFO - Started process (PID=10897) to work on /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py
+[2025-09-17T02:25:45.352+0000] {processor.py:914} INFO - Processing file /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py for tasks to queue
+[2025-09-17T02:25:45.353+0000] {logging_mixin.py:190} INFO - [2025-09-17T02:25:45.353+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py
+[2025-09-17T02:25:45.362+0000] {processor.py:925} INFO - DAG(s) 'DYNAMIC_FILE_TO_DB_LOADER' retrieved from /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py
+[2025-09-17T02:25:45.375+0000] {logging_mixin.py:190} INFO - [2025-09-17T02:25:45.375+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-17T02:25:45.384+0000] {logging_mixin.py:190} INFO - [2025-09-17T02:25:45.383+0000] {dag.py:4180} INFO - Setting next_dagrun for DYNAMIC_FILE_TO_DB_LOADER to 2025-09-17 02:00:00+00:00, run_after=2025-09-17 02:20:00+00:00
+[2025-09-17T02:25:45.390+0000] {processor.py:208} INFO - Processing /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py took 0.043 seconds
+[2025-09-17T02:26:15.850+0000] {processor.py:186} INFO - Started process (PID=10918) to work on /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py
+[2025-09-17T02:26:15.851+0000] {processor.py:914} INFO - Processing file /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py for tasks to queue
+[2025-09-17T02:26:15.852+0000] {logging_mixin.py:190} INFO - [2025-09-17T02:26:15.852+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py
+[2025-09-17T02:26:15.861+0000] {processor.py:925} INFO - DAG(s) 'DYNAMIC_FILE_TO_DB_LOADER' retrieved from /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py
+[2025-09-17T02:26:15.876+0000] {logging_mixin.py:190} INFO - [2025-09-17T02:26:15.875+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-17T02:26:15.885+0000] {logging_mixin.py:190} INFO - [2025-09-17T02:26:15.885+0000] {dag.py:4180} INFO - Setting next_dagrun for DYNAMIC_FILE_TO_DB_LOADER to 2025-09-17 02:00:00+00:00, run_after=2025-09-17 02:20:00+00:00
+[2025-09-17T02:26:15.892+0000] {processor.py:208} INFO - Processing /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py took 0.045 seconds
+[2025-09-17T02:26:46.350+0000] {processor.py:186} INFO - Started process (PID=10939) to work on /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py
+[2025-09-17T02:26:46.351+0000] {processor.py:914} INFO - Processing file /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py for tasks to queue
+[2025-09-17T02:26:46.352+0000] {logging_mixin.py:190} INFO - [2025-09-17T02:26:46.352+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py
+[2025-09-17T02:26:46.359+0000] {processor.py:925} INFO - DAG(s) 'DYNAMIC_FILE_TO_DB_LOADER' retrieved from /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py
+[2025-09-17T02:26:46.372+0000] {logging_mixin.py:190} INFO - [2025-09-17T02:26:46.372+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-17T02:26:46.381+0000] {logging_mixin.py:190} INFO - [2025-09-17T02:26:46.381+0000] {dag.py:4180} INFO - Setting next_dagrun for DYNAMIC_FILE_TO_DB_LOADER to 2025-09-17 02:00:00+00:00, run_after=2025-09-17 02:20:00+00:00
+[2025-09-17T02:26:46.386+0000] {processor.py:208} INFO - Processing /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py took 0.038 seconds
+[2025-09-17T02:27:16.865+0000] {processor.py:186} INFO - Started process (PID=10960) to work on /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py
+[2025-09-17T02:27:16.866+0000] {processor.py:914} INFO - Processing file /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py for tasks to queue
+[2025-09-17T02:27:16.867+0000] {logging_mixin.py:190} INFO - [2025-09-17T02:27:16.866+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py
+[2025-09-17T02:27:16.874+0000] {processor.py:925} INFO - DAG(s) 'DYNAMIC_FILE_TO_DB_LOADER' retrieved from /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py
+[2025-09-17T02:27:16.887+0000] {logging_mixin.py:190} INFO - [2025-09-17T02:27:16.887+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-17T02:27:16.895+0000] {logging_mixin.py:190} INFO - [2025-09-17T02:27:16.895+0000] {dag.py:4180} INFO - Setting next_dagrun for DYNAMIC_FILE_TO_DB_LOADER to 2025-09-17 02:00:00+00:00, run_after=2025-09-17 02:20:00+00:00
+[2025-09-17T02:27:16.901+0000] {processor.py:208} INFO - Processing /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py took 0.038 seconds
+[2025-09-17T02:27:47.365+0000] {processor.py:186} INFO - Started process (PID=10981) to work on /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py
+[2025-09-17T02:27:47.366+0000] {processor.py:914} INFO - Processing file /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py for tasks to queue
+[2025-09-17T02:27:47.367+0000] {logging_mixin.py:190} INFO - [2025-09-17T02:27:47.366+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py
+[2025-09-17T02:27:47.375+0000] {processor.py:925} INFO - DAG(s) 'DYNAMIC_FILE_TO_DB_LOADER' retrieved from /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py
+[2025-09-17T02:27:47.389+0000] {logging_mixin.py:190} INFO - [2025-09-17T02:27:47.388+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-17T02:27:47.397+0000] {logging_mixin.py:190} INFO - [2025-09-17T02:27:47.397+0000] {dag.py:4180} INFO - Setting next_dagrun for DYNAMIC_FILE_TO_DB_LOADER to 2025-09-17 02:00:00+00:00, run_after=2025-09-17 02:20:00+00:00
+[2025-09-17T02:27:47.404+0000] {processor.py:208} INFO - Processing /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py took 0.041 seconds
+[2025-09-17T02:28:17.888+0000] {processor.py:186} INFO - Started process (PID=11002) to work on /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py
+[2025-09-17T02:28:17.889+0000] {processor.py:914} INFO - Processing file /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py for tasks to queue
+[2025-09-17T02:28:17.890+0000] {logging_mixin.py:190} INFO - [2025-09-17T02:28:17.889+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py
+[2025-09-17T02:28:17.897+0000] {processor.py:925} INFO - DAG(s) 'DYNAMIC_FILE_TO_DB_LOADER' retrieved from /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py
+[2025-09-17T02:28:17.910+0000] {logging_mixin.py:190} INFO - [2025-09-17T02:28:17.910+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-17T02:28:17.918+0000] {logging_mixin.py:190} INFO - [2025-09-17T02:28:17.918+0000] {dag.py:4180} INFO - Setting next_dagrun for DYNAMIC_FILE_TO_DB_LOADER to 2025-09-17 02:00:00+00:00, run_after=2025-09-17 02:20:00+00:00
+[2025-09-17T02:28:17.924+0000] {processor.py:208} INFO - Processing /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py took 0.039 seconds
+[2025-09-17T02:28:48.399+0000] {processor.py:186} INFO - Started process (PID=11023) to work on /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py
+[2025-09-17T02:28:48.399+0000] {processor.py:914} INFO - Processing file /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py for tasks to queue
+[2025-09-17T02:28:48.400+0000] {logging_mixin.py:190} INFO - [2025-09-17T02:28:48.400+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py
+[2025-09-17T02:28:48.409+0000] {processor.py:925} INFO - DAG(s) 'DYNAMIC_FILE_TO_DB_LOADER' retrieved from /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py
+[2025-09-17T02:28:48.422+0000] {logging_mixin.py:190} INFO - [2025-09-17T02:28:48.422+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-17T02:28:48.430+0000] {logging_mixin.py:190} INFO - [2025-09-17T02:28:48.430+0000] {dag.py:4180} INFO - Setting next_dagrun for DYNAMIC_FILE_TO_DB_LOADER to 2025-09-17 02:00:00+00:00, run_after=2025-09-17 02:20:00+00:00
+[2025-09-17T02:28:48.437+0000] {processor.py:208} INFO - Processing /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py took 0.041 seconds
+[2025-09-17T02:29:18.889+0000] {processor.py:186} INFO - Started process (PID=11044) to work on /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py
+[2025-09-17T02:29:18.890+0000] {processor.py:914} INFO - Processing file /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py for tasks to queue
+[2025-09-17T02:29:18.891+0000] {logging_mixin.py:190} INFO - [2025-09-17T02:29:18.891+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py
+[2025-09-17T02:29:18.899+0000] {processor.py:925} INFO - DAG(s) 'DYNAMIC_FILE_TO_DB_LOADER' retrieved from /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py
+[2025-09-17T02:29:18.912+0000] {logging_mixin.py:190} INFO - [2025-09-17T02:29:18.912+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-17T02:29:18.922+0000] {logging_mixin.py:190} INFO - [2025-09-17T02:29:18.922+0000] {dag.py:4180} INFO - Setting next_dagrun for DYNAMIC_FILE_TO_DB_LOADER to 2025-09-17 02:00:00+00:00, run_after=2025-09-17 02:20:00+00:00
+[2025-09-17T02:29:18.928+0000] {processor.py:208} INFO - Processing /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py took 0.042 seconds
+[2025-09-17T02:29:49.474+0000] {processor.py:186} INFO - Started process (PID=11065) to work on /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py
+[2025-09-17T02:29:49.475+0000] {processor.py:914} INFO - Processing file /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py for tasks to queue
+[2025-09-17T02:29:49.476+0000] {logging_mixin.py:190} INFO - [2025-09-17T02:29:49.476+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py
+[2025-09-17T02:29:49.484+0000] {processor.py:925} INFO - DAG(s) 'DYNAMIC_FILE_TO_DB_LOADER' retrieved from /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py
+[2025-09-17T02:29:49.497+0000] {logging_mixin.py:190} INFO - [2025-09-17T02:29:49.497+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-17T02:29:49.505+0000] {logging_mixin.py:190} INFO - [2025-09-17T02:29:49.505+0000] {dag.py:4180} INFO - Setting next_dagrun for DYNAMIC_FILE_TO_DB_LOADER to 2025-09-17 02:00:00+00:00, run_after=2025-09-17 02:20:00+00:00
+[2025-09-17T02:29:49.511+0000] {processor.py:208} INFO - Processing /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py took 0.043 seconds
+[2025-09-17T02:30:20.003+0000] {processor.py:186} INFO - Started process (PID=11086) to work on /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py
+[2025-09-17T02:30:20.004+0000] {processor.py:914} INFO - Processing file /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py for tasks to queue
+[2025-09-17T02:30:20.005+0000] {logging_mixin.py:190} INFO - [2025-09-17T02:30:20.005+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py
+[2025-09-17T02:30:20.012+0000] {processor.py:925} INFO - DAG(s) 'DYNAMIC_FILE_TO_DB_LOADER' retrieved from /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py
+[2025-09-17T02:30:20.024+0000] {logging_mixin.py:190} INFO - [2025-09-17T02:30:20.024+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-17T02:30:20.032+0000] {logging_mixin.py:190} INFO - [2025-09-17T02:30:20.032+0000] {dag.py:4180} INFO - Setting next_dagrun for DYNAMIC_FILE_TO_DB_LOADER to 2025-09-17 02:00:00+00:00, run_after=2025-09-17 02:20:00+00:00
+[2025-09-17T02:30:20.038+0000] {processor.py:208} INFO - Processing /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py took 0.037 seconds
+[2025-09-17T02:30:50.554+0000] {processor.py:186} INFO - Started process (PID=11107) to work on /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py
+[2025-09-17T02:30:50.554+0000] {processor.py:914} INFO - Processing file /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py for tasks to queue
+[2025-09-17T02:30:50.555+0000] {logging_mixin.py:190} INFO - [2025-09-17T02:30:50.555+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py
+[2025-09-17T02:30:50.565+0000] {processor.py:925} INFO - DAG(s) 'DYNAMIC_FILE_TO_DB_LOADER' retrieved from /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py
+[2025-09-17T02:30:50.581+0000] {logging_mixin.py:190} INFO - [2025-09-17T02:30:50.581+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-17T02:30:50.592+0000] {logging_mixin.py:190} INFO - [2025-09-17T02:30:50.592+0000] {dag.py:4180} INFO - Setting next_dagrun for DYNAMIC_FILE_TO_DB_LOADER to 2025-09-17 02:00:00+00:00, run_after=2025-09-17 02:20:00+00:00
+[2025-09-17T02:30:50.600+0000] {processor.py:208} INFO - Processing /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py took 0.049 seconds
+[2025-09-17T02:31:21.033+0000] {processor.py:186} INFO - Started process (PID=11128) to work on /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py
+[2025-09-17T02:31:21.033+0000] {processor.py:914} INFO - Processing file /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py for tasks to queue
+[2025-09-17T02:31:21.034+0000] {logging_mixin.py:190} INFO - [2025-09-17T02:31:21.034+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py
+[2025-09-17T02:31:21.043+0000] {processor.py:925} INFO - DAG(s) 'DYNAMIC_FILE_TO_DB_LOADER' retrieved from /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py
+[2025-09-17T02:31:21.056+0000] {logging_mixin.py:190} INFO - [2025-09-17T02:31:21.056+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-17T02:31:21.065+0000] {logging_mixin.py:190} INFO - [2025-09-17T02:31:21.065+0000] {dag.py:4180} INFO - Setting next_dagrun for DYNAMIC_FILE_TO_DB_LOADER to 2025-09-17 02:00:00+00:00, run_after=2025-09-17 02:20:00+00:00
+[2025-09-17T02:31:21.071+0000] {processor.py:208} INFO - Processing /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py took 0.041 seconds
+[2025-09-17T02:31:51.572+0000] {processor.py:186} INFO - Started process (PID=11149) to work on /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py
+[2025-09-17T02:31:51.572+0000] {processor.py:914} INFO - Processing file /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py for tasks to queue
+[2025-09-17T02:31:51.573+0000] {logging_mixin.py:190} INFO - [2025-09-17T02:31:51.573+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py
+[2025-09-17T02:31:51.585+0000] {processor.py:925} INFO - DAG(s) 'DYNAMIC_FILE_TO_DB_LOADER' retrieved from /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py
+[2025-09-17T02:31:51.603+0000] {logging_mixin.py:190} INFO - [2025-09-17T02:31:51.603+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-17T02:31:51.613+0000] {logging_mixin.py:190} INFO - [2025-09-17T02:31:51.612+0000] {dag.py:4180} INFO - Setting next_dagrun for DYNAMIC_FILE_TO_DB_LOADER to 2025-09-17 02:00:00+00:00, run_after=2025-09-17 02:20:00+00:00
+[2025-09-17T02:31:51.619+0000] {processor.py:208} INFO - Processing /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py took 0.051 seconds
+[2025-09-17T02:32:22.086+0000] {processor.py:186} INFO - Started process (PID=11170) to work on /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py
+[2025-09-17T02:32:22.086+0000] {processor.py:914} INFO - Processing file /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py for tasks to queue
+[2025-09-17T02:32:22.087+0000] {logging_mixin.py:190} INFO - [2025-09-17T02:32:22.087+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py
+[2025-09-17T02:32:22.100+0000] {processor.py:925} INFO - DAG(s) 'DYNAMIC_FILE_TO_DB_LOADER' retrieved from /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py
+[2025-09-17T02:32:22.117+0000] {logging_mixin.py:190} INFO - [2025-09-17T02:32:22.117+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-17T02:32:22.126+0000] {logging_mixin.py:190} INFO - [2025-09-17T02:32:22.126+0000] {dag.py:4180} INFO - Setting next_dagrun for DYNAMIC_FILE_TO_DB_LOADER to 2025-09-17 02:00:00+00:00, run_after=2025-09-17 02:20:00+00:00
+[2025-09-17T02:32:22.132+0000] {processor.py:208} INFO - Processing /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py took 0.049 seconds
+[2025-09-17T02:32:52.683+0000] {processor.py:186} INFO - Started process (PID=11191) to work on /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py
+[2025-09-17T02:32:52.684+0000] {processor.py:914} INFO - Processing file /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py for tasks to queue
+[2025-09-17T02:32:52.685+0000] {logging_mixin.py:190} INFO - [2025-09-17T02:32:52.684+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py
+[2025-09-17T02:32:52.694+0000] {processor.py:925} INFO - DAG(s) 'DYNAMIC_FILE_TO_DB_LOADER' retrieved from /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py
+[2025-09-17T02:32:52.709+0000] {logging_mixin.py:190} INFO - [2025-09-17T02:32:52.708+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-17T02:32:52.718+0000] {logging_mixin.py:190} INFO - [2025-09-17T02:32:52.718+0000] {dag.py:4180} INFO - Setting next_dagrun for DYNAMIC_FILE_TO_DB_LOADER to 2025-09-17 02:00:00+00:00, run_after=2025-09-17 02:20:00+00:00
+[2025-09-17T02:32:52.725+0000] {processor.py:208} INFO - Processing /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py took 0.046 seconds
+[2025-09-17T02:33:23.138+0000] {processor.py:186} INFO - Started process (PID=11212) to work on /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py
+[2025-09-17T02:33:23.138+0000] {processor.py:914} INFO - Processing file /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py for tasks to queue
+[2025-09-17T02:33:23.139+0000] {logging_mixin.py:190} INFO - [2025-09-17T02:33:23.139+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py
+[2025-09-17T02:33:23.147+0000] {processor.py:925} INFO - DAG(s) 'DYNAMIC_FILE_TO_DB_LOADER' retrieved from /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py
+[2025-09-17T02:33:23.159+0000] {logging_mixin.py:190} INFO - [2025-09-17T02:33:23.159+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-17T02:33:23.167+0000] {logging_mixin.py:190} INFO - [2025-09-17T02:33:23.167+0000] {dag.py:4180} INFO - Setting next_dagrun for DYNAMIC_FILE_TO_DB_LOADER to 2025-09-17 02:00:00+00:00, run_after=2025-09-17 02:20:00+00:00
+[2025-09-17T02:33:23.173+0000] {processor.py:208} INFO - Processing /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py took 0.038 seconds
+[2025-09-17T02:33:53.702+0000] {processor.py:186} INFO - Started process (PID=11233) to work on /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py
+[2025-09-17T02:33:53.703+0000] {processor.py:914} INFO - Processing file /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py for tasks to queue
+[2025-09-17T02:33:53.704+0000] {logging_mixin.py:190} INFO - [2025-09-17T02:33:53.704+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py
+[2025-09-17T02:33:53.712+0000] {processor.py:925} INFO - DAG(s) 'DYNAMIC_FILE_TO_DB_LOADER' retrieved from /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py
+[2025-09-17T02:33:53.726+0000] {logging_mixin.py:190} INFO - [2025-09-17T02:33:53.726+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-17T02:33:53.735+0000] {logging_mixin.py:190} INFO - [2025-09-17T02:33:53.735+0000] {dag.py:4180} INFO - Setting next_dagrun for DYNAMIC_FILE_TO_DB_LOADER to 2025-09-17 02:00:00+00:00, run_after=2025-09-17 02:20:00+00:00
+[2025-09-17T02:33:53.741+0000] {processor.py:208} INFO - Processing /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py took 0.042 seconds
+[2025-09-17T02:34:24.224+0000] {processor.py:186} INFO - Started process (PID=11254) to work on /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py
+[2025-09-17T02:34:24.224+0000] {processor.py:914} INFO - Processing file /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py for tasks to queue
+[2025-09-17T02:34:24.225+0000] {logging_mixin.py:190} INFO - [2025-09-17T02:34:24.225+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py
+[2025-09-17T02:34:24.234+0000] {processor.py:925} INFO - DAG(s) 'DYNAMIC_FILE_TO_DB_LOADER' retrieved from /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py
+[2025-09-17T02:34:24.248+0000] {logging_mixin.py:190} INFO - [2025-09-17T02:34:24.248+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-17T02:34:24.257+0000] {logging_mixin.py:190} INFO - [2025-09-17T02:34:24.257+0000] {dag.py:4180} INFO - Setting next_dagrun for DYNAMIC_FILE_TO_DB_LOADER to 2025-09-17 02:00:00+00:00, run_after=2025-09-17 02:20:00+00:00
+[2025-09-17T02:34:24.263+0000] {processor.py:208} INFO - Processing /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py took 0.042 seconds
+[2025-09-17T02:34:54.706+0000] {processor.py:186} INFO - Started process (PID=11275) to work on /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py
+[2025-09-17T02:34:54.707+0000] {processor.py:914} INFO - Processing file /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py for tasks to queue
+[2025-09-17T02:34:54.708+0000] {logging_mixin.py:190} INFO - [2025-09-17T02:34:54.708+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py
+[2025-09-17T02:34:54.715+0000] {processor.py:925} INFO - DAG(s) 'DYNAMIC_FILE_TO_DB_LOADER' retrieved from /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py
+[2025-09-17T02:34:54.727+0000] {logging_mixin.py:190} INFO - [2025-09-17T02:34:54.727+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-17T02:34:54.735+0000] {logging_mixin.py:190} INFO - [2025-09-17T02:34:54.735+0000] {dag.py:4180} INFO - Setting next_dagrun for DYNAMIC_FILE_TO_DB_LOADER to 2025-09-17 02:00:00+00:00, run_after=2025-09-17 02:20:00+00:00
+[2025-09-17T02:34:54.742+0000] {processor.py:208} INFO - Processing /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py took 0.039 seconds
+[2025-09-17T02:35:25.217+0000] {processor.py:186} INFO - Started process (PID=11296) to work on /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py
+[2025-09-17T02:35:25.217+0000] {processor.py:914} INFO - Processing file /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py for tasks to queue
+[2025-09-17T02:35:25.218+0000] {logging_mixin.py:190} INFO - [2025-09-17T02:35:25.218+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py
+[2025-09-17T02:35:25.226+0000] {processor.py:925} INFO - DAG(s) 'DYNAMIC_FILE_TO_DB_LOADER' retrieved from /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py
+[2025-09-17T02:35:25.238+0000] {logging_mixin.py:190} INFO - [2025-09-17T02:35:25.238+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-17T02:35:25.247+0000] {logging_mixin.py:190} INFO - [2025-09-17T02:35:25.247+0000] {dag.py:4180} INFO - Setting next_dagrun for DYNAMIC_FILE_TO_DB_LOADER to 2025-09-17 02:00:00+00:00, run_after=2025-09-17 02:20:00+00:00
+[2025-09-17T02:35:25.253+0000] {processor.py:208} INFO - Processing /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py took 0.038 seconds
+[2025-09-17T02:35:55.763+0000] {processor.py:186} INFO - Started process (PID=11317) to work on /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py
+[2025-09-17T02:35:55.763+0000] {processor.py:914} INFO - Processing file /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py for tasks to queue
+[2025-09-17T02:35:55.764+0000] {logging_mixin.py:190} INFO - [2025-09-17T02:35:55.764+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py
+[2025-09-17T02:35:55.773+0000] {processor.py:925} INFO - DAG(s) 'DYNAMIC_FILE_TO_DB_LOADER' retrieved from /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py
+[2025-09-17T02:35:55.785+0000] {logging_mixin.py:190} INFO - [2025-09-17T02:35:55.785+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-17T02:35:55.793+0000] {logging_mixin.py:190} INFO - [2025-09-17T02:35:55.793+0000] {dag.py:4180} INFO - Setting next_dagrun for DYNAMIC_FILE_TO_DB_LOADER to 2025-09-17 02:00:00+00:00, run_after=2025-09-17 02:20:00+00:00
+[2025-09-17T02:35:55.799+0000] {processor.py:208} INFO - Processing /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py took 0.040 seconds
+[2025-09-17T02:36:26.197+0000] {processor.py:186} INFO - Started process (PID=11338) to work on /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py
+[2025-09-17T02:36:26.197+0000] {processor.py:914} INFO - Processing file /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py for tasks to queue
+[2025-09-17T02:36:26.198+0000] {logging_mixin.py:190} INFO - [2025-09-17T02:36:26.198+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py
+[2025-09-17T02:36:26.206+0000] {processor.py:925} INFO - DAG(s) 'DYNAMIC_FILE_TO_DB_LOADER' retrieved from /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py
+[2025-09-17T02:36:26.218+0000] {logging_mixin.py:190} INFO - [2025-09-17T02:36:26.218+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-17T02:36:26.226+0000] {logging_mixin.py:190} INFO - [2025-09-17T02:36:26.226+0000] {dag.py:4180} INFO - Setting next_dagrun for DYNAMIC_FILE_TO_DB_LOADER to 2025-09-17 02:00:00+00:00, run_after=2025-09-17 02:20:00+00:00
+[2025-09-17T02:36:26.231+0000] {processor.py:208} INFO - Processing /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py took 0.037 seconds
+[2025-09-17T02:36:56.740+0000] {processor.py:186} INFO - Started process (PID=11359) to work on /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py
+[2025-09-17T02:36:56.741+0000] {processor.py:914} INFO - Processing file /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py for tasks to queue
+[2025-09-17T02:36:56.742+0000] {logging_mixin.py:190} INFO - [2025-09-17T02:36:56.742+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py
+[2025-09-17T02:36:56.752+0000] {processor.py:925} INFO - DAG(s) 'DYNAMIC_FILE_TO_DB_LOADER' retrieved from /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py
+[2025-09-17T02:36:56.764+0000] {logging_mixin.py:190} INFO - [2025-09-17T02:36:56.764+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-17T02:36:56.773+0000] {logging_mixin.py:190} INFO - [2025-09-17T02:36:56.772+0000] {dag.py:4180} INFO - Setting next_dagrun for DYNAMIC_FILE_TO_DB_LOADER to 2025-09-17 02:00:00+00:00, run_after=2025-09-17 02:20:00+00:00
+[2025-09-17T02:36:56.778+0000] {processor.py:208} INFO - Processing /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py took 0.041 seconds
+[2025-09-17T02:37:27.281+0000] {processor.py:186} INFO - Started process (PID=11380) to work on /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py
+[2025-09-17T02:37:27.281+0000] {processor.py:914} INFO - Processing file /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py for tasks to queue
+[2025-09-17T02:37:27.282+0000] {logging_mixin.py:190} INFO - [2025-09-17T02:37:27.282+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py
+[2025-09-17T02:37:27.291+0000] {processor.py:925} INFO - DAG(s) 'DYNAMIC_FILE_TO_DB_LOADER' retrieved from /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py
+[2025-09-17T02:37:27.303+0000] {logging_mixin.py:190} INFO - [2025-09-17T02:37:27.303+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-17T02:37:27.311+0000] {logging_mixin.py:190} INFO - [2025-09-17T02:37:27.311+0000] {dag.py:4180} INFO - Setting next_dagrun for DYNAMIC_FILE_TO_DB_LOADER to 2025-09-17 02:00:00+00:00, run_after=2025-09-17 02:20:00+00:00
+[2025-09-17T02:37:27.317+0000] {processor.py:208} INFO - Processing /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py took 0.039 seconds
+[2025-09-17T02:37:57.884+0000] {processor.py:186} INFO - Started process (PID=11401) to work on /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py
+[2025-09-17T02:37:57.885+0000] {processor.py:914} INFO - Processing file /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py for tasks to queue
+[2025-09-17T02:37:57.886+0000] {logging_mixin.py:190} INFO - [2025-09-17T02:37:57.886+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py
+[2025-09-17T02:37:57.894+0000] {processor.py:925} INFO - DAG(s) 'DYNAMIC_FILE_TO_DB_LOADER' retrieved from /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py
+[2025-09-17T02:37:57.906+0000] {logging_mixin.py:190} INFO - [2025-09-17T02:37:57.906+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-17T02:37:57.914+0000] {logging_mixin.py:190} INFO - [2025-09-17T02:37:57.914+0000] {dag.py:4180} INFO - Setting next_dagrun for DYNAMIC_FILE_TO_DB_LOADER to 2025-09-17 02:00:00+00:00, run_after=2025-09-17 02:20:00+00:00
+[2025-09-17T02:37:57.920+0000] {processor.py:208} INFO - Processing /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py took 0.039 seconds
+[2025-09-17T02:38:28.844+0000] {processor.py:186} INFO - Started process (PID=11422) to work on /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py
+[2025-09-17T02:38:28.845+0000] {processor.py:914} INFO - Processing file /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py for tasks to queue
+[2025-09-17T02:38:28.846+0000] {logging_mixin.py:190} INFO - [2025-09-17T02:38:28.845+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py
+[2025-09-17T02:38:28.854+0000] {processor.py:925} INFO - DAG(s) 'DYNAMIC_FILE_TO_DB_LOADER' retrieved from /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py
+[2025-09-17T02:38:28.867+0000] {logging_mixin.py:190} INFO - [2025-09-17T02:38:28.867+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-17T02:38:28.876+0000] {logging_mixin.py:190} INFO - [2025-09-17T02:38:28.876+0000] {dag.py:4180} INFO - Setting next_dagrun for DYNAMIC_FILE_TO_DB_LOADER to 2025-09-17 02:00:00+00:00, run_after=2025-09-17 02:20:00+00:00
+[2025-09-17T02:38:28.881+0000] {processor.py:208} INFO - Processing /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py took 0.043 seconds
+[2025-09-17T02:38:59.374+0000] {processor.py:186} INFO - Started process (PID=11443) to work on /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py
+[2025-09-17T02:38:59.375+0000] {processor.py:914} INFO - Processing file /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py for tasks to queue
+[2025-09-17T02:38:59.375+0000] {logging_mixin.py:190} INFO - [2025-09-17T02:38:59.375+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py
+[2025-09-17T02:38:59.384+0000] {processor.py:925} INFO - DAG(s) 'DYNAMIC_FILE_TO_DB_LOADER' retrieved from /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py
+[2025-09-17T02:38:59.397+0000] {logging_mixin.py:190} INFO - [2025-09-17T02:38:59.397+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-17T02:38:59.405+0000] {logging_mixin.py:190} INFO - [2025-09-17T02:38:59.405+0000] {dag.py:4180} INFO - Setting next_dagrun for DYNAMIC_FILE_TO_DB_LOADER to 2025-09-17 02:00:00+00:00, run_after=2025-09-17 02:20:00+00:00
+[2025-09-17T02:38:59.411+0000] {processor.py:208} INFO - Processing /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py took 0.039 seconds
+[2025-09-17T02:39:29.931+0000] {processor.py:186} INFO - Started process (PID=11464) to work on /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py
+[2025-09-17T02:39:29.931+0000] {processor.py:914} INFO - Processing file /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py for tasks to queue
+[2025-09-17T02:39:29.932+0000] {logging_mixin.py:190} INFO - [2025-09-17T02:39:29.932+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py
+[2025-09-17T02:39:29.940+0000] {processor.py:925} INFO - DAG(s) 'DYNAMIC_FILE_TO_DB_LOADER' retrieved from /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py
+[2025-09-17T02:39:29.954+0000] {logging_mixin.py:190} INFO - [2025-09-17T02:39:29.953+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-17T02:39:29.961+0000] {logging_mixin.py:190} INFO - [2025-09-17T02:39:29.961+0000] {dag.py:4180} INFO - Setting next_dagrun for DYNAMIC_FILE_TO_DB_LOADER to 2025-09-17 02:00:00+00:00, run_after=2025-09-17 02:20:00+00:00
+[2025-09-17T02:39:29.967+0000] {processor.py:208} INFO - Processing /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py took 0.039 seconds
+[2025-09-17T02:40:00.501+0000] {processor.py:186} INFO - Started process (PID=11485) to work on /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py
+[2025-09-17T02:40:00.502+0000] {processor.py:914} INFO - Processing file /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py for tasks to queue
+[2025-09-17T02:40:00.503+0000] {logging_mixin.py:190} INFO - [2025-09-17T02:40:00.502+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py
+[2025-09-17T02:40:00.510+0000] {processor.py:925} INFO - DAG(s) 'DYNAMIC_FILE_TO_DB_LOADER' retrieved from /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py
+[2025-09-17T02:40:00.522+0000] {logging_mixin.py:190} INFO - [2025-09-17T02:40:00.521+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-17T02:40:00.530+0000] {logging_mixin.py:190} INFO - [2025-09-17T02:40:00.530+0000] {dag.py:4180} INFO - Setting next_dagrun for DYNAMIC_FILE_TO_DB_LOADER to 2025-09-17 02:20:00+00:00, run_after=2025-09-17 02:40:00+00:00
+[2025-09-17T02:40:00.535+0000] {processor.py:208} INFO - Processing /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py took 0.037 seconds
+[2025-09-17T02:45:50.754+0000] {processor.py:186} INFO - Started process (PID=11506) to work on /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py
+[2025-09-17T02:45:50.754+0000] {processor.py:914} INFO - Processing file /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py for tasks to queue
+[2025-09-17T02:45:50.755+0000] {logging_mixin.py:190} INFO - [2025-09-17T02:45:50.755+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py
+[2025-09-17T02:45:50.763+0000] {processor.py:925} INFO - DAG(s) 'DYNAMIC_FILE_TO_DB_LOADER' retrieved from /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py
+[2025-09-17T02:45:50.776+0000] {logging_mixin.py:190} INFO - [2025-09-17T02:45:50.775+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-17T02:45:50.784+0000] {logging_mixin.py:190} INFO - [2025-09-17T02:45:50.783+0000] {dag.py:4180} INFO - Setting next_dagrun for DYNAMIC_FILE_TO_DB_LOADER to 2025-09-17 02:20:00+00:00, run_after=2025-09-17 02:40:00+00:00
+[2025-09-17T02:45:50.789+0000] {processor.py:208} INFO - Processing /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py took 0.038 seconds
+[2025-09-17T04:07:23.320+0000] {processor.py:186} INFO - Started process (PID=11527) to work on /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py
+[2025-09-17T04:07:23.321+0000] {processor.py:914} INFO - Processing file /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py for tasks to queue
+[2025-09-17T04:07:23.322+0000] {logging_mixin.py:190} INFO - [2025-09-17T04:07:23.322+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py
+[2025-09-17T04:07:23.328+0000] {processor.py:925} INFO - DAG(s) 'DYNAMIC_FILE_TO_DB_LOADER' retrieved from /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py
+[2025-09-17T04:07:23.341+0000] {logging_mixin.py:190} INFO - [2025-09-17T04:07:23.341+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-17T04:07:23.349+0000] {logging_mixin.py:190} INFO - [2025-09-17T04:07:23.349+0000] {dag.py:4180} INFO - Setting next_dagrun for DYNAMIC_FILE_TO_DB_LOADER to 2025-09-17 03:40:00+00:00, run_after=2025-09-17 04:00:00+00:00
+[2025-09-17T04:07:23.355+0000] {processor.py:208} INFO - Processing /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py took 0.038 seconds
+[2025-09-17T05:29:55.196+0000] {processor.py:186} INFO - Started process (PID=11548) to work on /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py
+[2025-09-17T05:29:55.196+0000] {processor.py:914} INFO - Processing file /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py for tasks to queue
+[2025-09-17T05:29:55.197+0000] {logging_mixin.py:190} INFO - [2025-09-17T05:29:55.197+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py
+[2025-09-17T05:29:55.205+0000] {processor.py:925} INFO - DAG(s) 'DYNAMIC_FILE_TO_DB_LOADER' retrieved from /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py
+[2025-09-17T05:29:55.217+0000] {logging_mixin.py:190} INFO - [2025-09-17T05:29:55.217+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-17T05:29:55.226+0000] {logging_mixin.py:190} INFO - [2025-09-17T05:29:55.226+0000] {dag.py:4180} INFO - Setting next_dagrun for DYNAMIC_FILE_TO_DB_LOADER to 2025-09-17 05:00:00+00:00, run_after=2025-09-17 05:20:00+00:00
+[2025-09-17T05:29:55.231+0000] {processor.py:208} INFO - Processing /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py took 0.038 seconds
+[2025-09-17T06:41:47.104+0000] {processor.py:186} INFO - Started process (PID=11569) to work on /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py
+[2025-09-17T06:41:47.105+0000] {processor.py:914} INFO - Processing file /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py for tasks to queue
+[2025-09-17T06:41:47.106+0000] {logging_mixin.py:190} INFO - [2025-09-17T06:41:47.106+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py
+[2025-09-17T06:41:47.115+0000] {processor.py:925} INFO - DAG(s) 'DYNAMIC_FILE_TO_DB_LOADER' retrieved from /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py
+[2025-09-17T06:41:47.129+0000] {logging_mixin.py:190} INFO - [2025-09-17T06:41:47.129+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-17T06:41:47.138+0000] {logging_mixin.py:190} INFO - [2025-09-17T06:41:47.138+0000] {dag.py:4180} INFO - Setting next_dagrun for DYNAMIC_FILE_TO_DB_LOADER to 2025-09-17 06:20:00+00:00, run_after=2025-09-17 06:40:00+00:00
+[2025-09-17T06:41:47.145+0000] {processor.py:208} INFO - Processing /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py took 0.043 seconds
+[2025-09-17T07:31:03.966+0000] {processor.py:186} INFO - Started process (PID=11590) to work on /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py
+[2025-09-17T07:31:03.967+0000] {processor.py:914} INFO - Processing file /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py for tasks to queue
+[2025-09-17T07:31:03.968+0000] {logging_mixin.py:190} INFO - [2025-09-17T07:31:03.968+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py
+[2025-09-17T07:31:03.976+0000] {processor.py:925} INFO - DAG(s) 'DYNAMIC_FILE_TO_DB_LOADER' retrieved from /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py
+[2025-09-17T07:31:03.988+0000] {logging_mixin.py:190} INFO - [2025-09-17T07:31:03.988+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-17T07:31:03.997+0000] {logging_mixin.py:190} INFO - [2025-09-17T07:31:03.997+0000] {dag.py:4180} INFO - Setting next_dagrun for DYNAMIC_FILE_TO_DB_LOADER to 2025-09-17 07:00:00+00:00, run_after=2025-09-17 07:20:00+00:00
+[2025-09-17T07:31:04.003+0000] {processor.py:208} INFO - Processing /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py took 0.039 seconds
+[2025-09-17T08:43:49.913+0000] {processor.py:186} INFO - Started process (PID=11611) to work on /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py
+[2025-09-17T08:43:49.914+0000] {processor.py:914} INFO - Processing file /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py for tasks to queue
+[2025-09-17T08:43:49.915+0000] {logging_mixin.py:190} INFO - [2025-09-17T08:43:49.915+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py
+[2025-09-17T08:43:49.924+0000] {processor.py:925} INFO - DAG(s) 'DYNAMIC_FILE_TO_DB_LOADER' retrieved from /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py
+[2025-09-17T08:43:49.936+0000] {logging_mixin.py:190} INFO - [2025-09-17T08:43:49.936+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-17T08:43:49.945+0000] {logging_mixin.py:190} INFO - [2025-09-17T08:43:49.945+0000] {dag.py:4180} INFO - Setting next_dagrun for DYNAMIC_FILE_TO_DB_LOADER to 2025-09-17 08:20:00+00:00, run_after=2025-09-17 08:40:00+00:00
+[2025-09-17T08:43:49.951+0000] {processor.py:208} INFO - Processing /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py took 0.040 seconds
+[2025-09-17T10:13:45.262+0000] {processor.py:186} INFO - Started process (PID=11632) to work on /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py
+[2025-09-17T10:13:45.263+0000] {processor.py:914} INFO - Processing file /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py for tasks to queue
+[2025-09-17T10:13:45.264+0000] {logging_mixin.py:190} INFO - [2025-09-17T10:13:45.264+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py
+[2025-09-17T10:13:45.270+0000] {processor.py:925} INFO - DAG(s) 'DYNAMIC_FILE_TO_DB_LOADER' retrieved from /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py
+[2025-09-17T10:13:45.283+0000] {logging_mixin.py:190} INFO - [2025-09-17T10:13:45.283+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-17T10:13:45.292+0000] {logging_mixin.py:190} INFO - [2025-09-17T10:13:45.292+0000] {dag.py:4180} INFO - Setting next_dagrun for DYNAMIC_FILE_TO_DB_LOADER to 2025-09-17 09:40:00+00:00, run_after=2025-09-17 10:00:00+00:00
+[2025-09-17T10:13:45.300+0000] {processor.py:208} INFO - Processing /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py took 0.040 seconds
+[2025-09-17T10:24:29.209+0000] {processor.py:186} INFO - Started process (PID=11653) to work on /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py
+[2025-09-17T10:24:29.210+0000] {processor.py:914} INFO - Processing file /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py for tasks to queue
+[2025-09-17T10:24:29.211+0000] {logging_mixin.py:190} INFO - [2025-09-17T10:24:29.211+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py
+[2025-09-17T10:24:29.221+0000] {processor.py:925} INFO - DAG(s) 'DYNAMIC_FILE_TO_DB_LOADER' retrieved from /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py
+[2025-09-17T10:24:29.237+0000] {logging_mixin.py:190} INFO - [2025-09-17T10:24:29.236+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-17T10:24:29.248+0000] {logging_mixin.py:190} INFO - [2025-09-17T10:24:29.248+0000] {dag.py:4180} INFO - Setting next_dagrun for DYNAMIC_FILE_TO_DB_LOADER to 2025-09-17 10:00:00+00:00, run_after=2025-09-17 10:20:00+00:00
+[2025-09-17T10:24:29.258+0000] {processor.py:208} INFO - Processing /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py took 0.052 seconds
+[2025-09-17T10:26:26.772+0000] {processor.py:186} INFO - Started process (PID=11672) to work on /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py
+[2025-09-17T10:26:26.772+0000] {processor.py:914} INFO - Processing file /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py for tasks to queue
+[2025-09-17T10:26:26.774+0000] {logging_mixin.py:190} INFO - [2025-09-17T10:26:26.773+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py
+[2025-09-17T10:26:26.782+0000] {processor.py:925} INFO - DAG(s) 'DYNAMIC_FILE_TO_DB_LOADER' retrieved from /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py
+[2025-09-17T10:26:26.795+0000] {logging_mixin.py:190} INFO - [2025-09-17T10:26:26.795+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-17T10:26:26.805+0000] {logging_mixin.py:190} INFO - [2025-09-17T10:26:26.805+0000] {dag.py:4180} INFO - Setting next_dagrun for DYNAMIC_FILE_TO_DB_LOADER to 2025-09-17 10:00:00+00:00, run_after=2025-09-17 10:20:00+00:00
+[2025-09-17T10:26:26.811+0000] {processor.py:208} INFO - Processing /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py took 0.044 seconds
+[2025-09-17T11:01:33.795+0000] {processor.py:186} INFO - Started process (PID=11695) to work on /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py
+[2025-09-17T11:01:33.796+0000] {processor.py:914} INFO - Processing file /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py for tasks to queue
+[2025-09-17T11:01:33.797+0000] {logging_mixin.py:190} INFO - [2025-09-17T11:01:33.797+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py
+[2025-09-17T11:01:33.805+0000] {processor.py:925} INFO - DAG(s) 'DYNAMIC_FILE_TO_DB_LOADER' retrieved from /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py
+[2025-09-17T11:01:33.818+0000] {logging_mixin.py:190} INFO - [2025-09-17T11:01:33.818+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-17T11:01:33.827+0000] {logging_mixin.py:190} INFO - [2025-09-17T11:01:33.827+0000] {dag.py:4180} INFO - Setting next_dagrun for DYNAMIC_FILE_TO_DB_LOADER to 2025-09-17 10:40:00+00:00, run_after=2025-09-17 11:00:00+00:00
+[2025-09-17T11:01:33.833+0000] {processor.py:208} INFO - Processing /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py took 0.041 seconds
+[2025-09-17T12:04:00.898+0000] {processor.py:186} INFO - Started process (PID=11716) to work on /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py
+[2025-09-17T12:04:00.899+0000] {processor.py:914} INFO - Processing file /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py for tasks to queue
+[2025-09-17T12:04:00.900+0000] {logging_mixin.py:190} INFO - [2025-09-17T12:04:00.900+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py
+[2025-09-17T12:04:00.907+0000] {processor.py:925} INFO - DAG(s) 'DYNAMIC_FILE_TO_DB_LOADER' retrieved from /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py
+[2025-09-17T12:04:00.919+0000] {logging_mixin.py:190} INFO - [2025-09-17T12:04:00.919+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-17T12:04:00.927+0000] {logging_mixin.py:190} INFO - [2025-09-17T12:04:00.927+0000] {dag.py:4180} INFO - Setting next_dagrun for DYNAMIC_FILE_TO_DB_LOADER to 2025-09-17 11:40:00+00:00, run_after=2025-09-17 12:00:00+00:00
+[2025-09-17T12:04:00.933+0000] {processor.py:208} INFO - Processing /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py took 0.037 seconds
+[2025-09-17T13:16:15.004+0000] {processor.py:186} INFO - Started process (PID=11737) to work on /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py
+[2025-09-17T13:16:15.004+0000] {processor.py:914} INFO - Processing file /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py for tasks to queue
+[2025-09-17T13:16:15.005+0000] {logging_mixin.py:190} INFO - [2025-09-17T13:16:15.005+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py
+[2025-09-17T13:16:15.014+0000] {processor.py:925} INFO - DAG(s) 'DYNAMIC_FILE_TO_DB_LOADER' retrieved from /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py
+[2025-09-17T13:16:15.026+0000] {logging_mixin.py:190} INFO - [2025-09-17T13:16:15.026+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-17T13:16:15.035+0000] {logging_mixin.py:190} INFO - [2025-09-17T13:16:15.035+0000] {dag.py:4180} INFO - Setting next_dagrun for DYNAMIC_FILE_TO_DB_LOADER to 2025-09-17 12:20:00+00:00, run_after=2025-09-17 12:40:00+00:00
+[2025-09-17T13:16:15.041+0000] {processor.py:208} INFO - Processing /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py took 0.040 seconds
+[2025-09-17T13:48:51.308+0000] {processor.py:186} INFO - Started process (PID=11758) to work on /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py
+[2025-09-17T13:48:51.309+0000] {processor.py:914} INFO - Processing file /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py for tasks to queue
+[2025-09-17T13:48:51.310+0000] {logging_mixin.py:190} INFO - [2025-09-17T13:48:51.310+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py
+[2025-09-17T13:48:51.317+0000] {processor.py:925} INFO - DAG(s) 'DYNAMIC_FILE_TO_DB_LOADER' retrieved from /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py
+[2025-09-17T13:48:51.329+0000] {logging_mixin.py:190} INFO - [2025-09-17T13:48:51.329+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-17T13:48:51.340+0000] {logging_mixin.py:190} INFO - [2025-09-17T13:48:51.340+0000] {dag.py:4180} INFO - Setting next_dagrun for DYNAMIC_FILE_TO_DB_LOADER to 2025-09-17 12:20:00+00:00, run_after=2025-09-17 12:40:00+00:00
+[2025-09-17T13:48:51.347+0000] {processor.py:208} INFO - Processing /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py took 0.041 seconds
+[2025-09-17T14:49:57.425+0000] {processor.py:186} INFO - Started process (PID=11779) to work on /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py
+[2025-09-17T14:49:57.426+0000] {processor.py:914} INFO - Processing file /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py for tasks to queue
+[2025-09-17T14:49:57.427+0000] {logging_mixin.py:190} INFO - [2025-09-17T14:49:57.427+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py
+[2025-09-17T14:49:57.435+0000] {processor.py:925} INFO - DAG(s) 'DYNAMIC_FILE_TO_DB_LOADER' retrieved from /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py
+[2025-09-17T14:49:57.448+0000] {logging_mixin.py:190} INFO - [2025-09-17T14:49:57.448+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-17T14:49:57.456+0000] {logging_mixin.py:190} INFO - [2025-09-17T14:49:57.456+0000] {dag.py:4180} INFO - Setting next_dagrun for DYNAMIC_FILE_TO_DB_LOADER to 2025-09-17 12:20:00+00:00, run_after=2025-09-17 12:40:00+00:00
+[2025-09-17T14:49:57.462+0000] {processor.py:208} INFO - Processing /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py took 0.039 seconds
+[2025-09-17T16:25:32.294+0000] {processor.py:186} INFO - Started process (PID=11798) to work on /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py
+[2025-09-17T16:25:32.294+0000] {processor.py:914} INFO - Processing file /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py for tasks to queue
+[2025-09-17T16:25:32.295+0000] {logging_mixin.py:190} INFO - [2025-09-17T16:25:32.295+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py
+[2025-09-17T16:25:32.302+0000] {processor.py:925} INFO - DAG(s) 'DYNAMIC_FILE_TO_DB_LOADER' retrieved from /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py
+[2025-09-17T16:25:32.314+0000] {logging_mixin.py:190} INFO - [2025-09-17T16:25:32.314+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-17T16:25:32.323+0000] {logging_mixin.py:190} INFO - [2025-09-17T16:25:32.323+0000] {dag.py:4180} INFO - Setting next_dagrun for DYNAMIC_FILE_TO_DB_LOADER to 2025-09-17 12:20:00+00:00, run_after=2025-09-17 12:40:00+00:00
+[2025-09-17T16:25:32.330+0000] {processor.py:208} INFO - Processing /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py took 0.039 seconds
+[2025-09-17T17:40:23.184+0000] {processor.py:186} INFO - Started process (PID=11821) to work on /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py
+[2025-09-17T17:40:23.184+0000] {processor.py:914} INFO - Processing file /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py for tasks to queue
+[2025-09-17T17:40:23.185+0000] {logging_mixin.py:190} INFO - [2025-09-17T17:40:23.185+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py
+[2025-09-17T17:40:23.193+0000] {processor.py:925} INFO - DAG(s) 'DYNAMIC_FILE_TO_DB_LOADER' retrieved from /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py
+[2025-09-17T17:40:23.207+0000] {logging_mixin.py:190} INFO - [2025-09-17T17:40:23.207+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-17T17:40:23.216+0000] {logging_mixin.py:190} INFO - [2025-09-17T17:40:23.216+0000] {dag.py:4180} INFO - Setting next_dagrun for DYNAMIC_FILE_TO_DB_LOADER to 2025-09-17 12:20:00+00:00, run_after=2025-09-17 12:40:00+00:00
+[2025-09-17T17:40:23.222+0000] {processor.py:208} INFO - Processing /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py took 0.042 seconds
+[2025-09-17T18:28:39.054+0000] {processor.py:186} INFO - Started process (PID=11842) to work on /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py
+[2025-09-17T18:28:39.055+0000] {processor.py:914} INFO - Processing file /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py for tasks to queue
+[2025-09-17T18:28:39.056+0000] {logging_mixin.py:190} INFO - [2025-09-17T18:28:39.056+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py
+[2025-09-17T18:28:39.064+0000] {processor.py:925} INFO - DAG(s) 'DYNAMIC_FILE_TO_DB_LOADER' retrieved from /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py
+[2025-09-17T18:28:39.077+0000] {logging_mixin.py:190} INFO - [2025-09-17T18:28:39.077+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-17T18:28:39.085+0000] {logging_mixin.py:190} INFO - [2025-09-17T18:28:39.085+0000] {dag.py:4180} INFO - Setting next_dagrun for DYNAMIC_FILE_TO_DB_LOADER to 2025-09-17 12:20:00+00:00, run_after=2025-09-17 12:40:00+00:00
+[2025-09-17T18:28:39.091+0000] {processor.py:208} INFO - Processing /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py took 0.040 seconds
+[2025-09-17T18:29:10.004+0000] {processor.py:186} INFO - Started process (PID=11863) to work on /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py
+[2025-09-17T18:29:10.005+0000] {processor.py:914} INFO - Processing file /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py for tasks to queue
+[2025-09-17T18:29:10.006+0000] {logging_mixin.py:190} INFO - [2025-09-17T18:29:10.006+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py
+[2025-09-17T18:29:10.019+0000] {processor.py:925} INFO - DAG(s) 'DYNAMIC_FILE_TO_DB_LOADER' retrieved from /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py
+[2025-09-17T18:29:10.037+0000] {logging_mixin.py:190} INFO - [2025-09-17T18:29:10.037+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-17T18:29:10.049+0000] {logging_mixin.py:190} INFO - [2025-09-17T18:29:10.049+0000] {dag.py:4180} INFO - Setting next_dagrun for DYNAMIC_FILE_TO_DB_LOADER to 2025-09-17 12:20:00+00:00, run_after=2025-09-17 12:40:00+00:00
+[2025-09-17T18:29:10.056+0000] {processor.py:208} INFO - Processing /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py took 0.059 seconds
+[2025-09-17T18:29:40.516+0000] {processor.py:186} INFO - Started process (PID=11884) to work on /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py
+[2025-09-17T18:29:40.516+0000] {processor.py:914} INFO - Processing file /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py for tasks to queue
+[2025-09-17T18:29:40.517+0000] {logging_mixin.py:190} INFO - [2025-09-17T18:29:40.517+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py
+[2025-09-17T18:29:40.526+0000] {processor.py:925} INFO - DAG(s) 'DYNAMIC_FILE_TO_DB_LOADER' retrieved from /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py
+[2025-09-17T18:29:40.539+0000] {logging_mixin.py:190} INFO - [2025-09-17T18:29:40.539+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-17T18:29:40.548+0000] {logging_mixin.py:190} INFO - [2025-09-17T18:29:40.548+0000] {dag.py:4180} INFO - Setting next_dagrun for DYNAMIC_FILE_TO_DB_LOADER to 2025-09-17 12:20:00+00:00, run_after=2025-09-17 12:40:00+00:00
+[2025-09-17T18:29:40.554+0000] {processor.py:208} INFO - Processing /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py took 0.041 seconds
+[2025-09-17T18:30:11.034+0000] {processor.py:186} INFO - Started process (PID=11905) to work on /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py
+[2025-09-17T18:30:11.035+0000] {processor.py:914} INFO - Processing file /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py for tasks to queue
+[2025-09-17T18:30:11.036+0000] {logging_mixin.py:190} INFO - [2025-09-17T18:30:11.035+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py
+[2025-09-17T18:30:11.043+0000] {processor.py:925} INFO - DAG(s) 'DYNAMIC_FILE_TO_DB_LOADER' retrieved from /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py
+[2025-09-17T18:30:11.056+0000] {logging_mixin.py:190} INFO - [2025-09-17T18:30:11.056+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-17T18:30:11.065+0000] {logging_mixin.py:190} INFO - [2025-09-17T18:30:11.065+0000] {dag.py:4180} INFO - Setting next_dagrun for DYNAMIC_FILE_TO_DB_LOADER to 2025-09-17 12:20:00+00:00, run_after=2025-09-17 12:40:00+00:00
+[2025-09-17T18:30:11.072+0000] {processor.py:208} INFO - Processing /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py took 0.040 seconds
+[2025-09-17T18:30:41.525+0000] {processor.py:186} INFO - Started process (PID=11926) to work on /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py
+[2025-09-17T18:30:41.526+0000] {processor.py:914} INFO - Processing file /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py for tasks to queue
+[2025-09-17T18:30:41.526+0000] {logging_mixin.py:190} INFO - [2025-09-17T18:30:41.526+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py
+[2025-09-17T18:30:41.533+0000] {processor.py:925} INFO - DAG(s) 'DYNAMIC_FILE_TO_DB_LOADER' retrieved from /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py
+[2025-09-17T18:30:41.545+0000] {logging_mixin.py:190} INFO - [2025-09-17T18:30:41.545+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-17T18:30:41.554+0000] {logging_mixin.py:190} INFO - [2025-09-17T18:30:41.554+0000] {dag.py:4180} INFO - Setting next_dagrun for DYNAMIC_FILE_TO_DB_LOADER to 2025-09-17 12:20:00+00:00, run_after=2025-09-17 12:40:00+00:00
+[2025-09-17T18:30:41.559+0000] {processor.py:208} INFO - Processing /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py took 0.038 seconds
+[2025-09-17T18:31:12.096+0000] {processor.py:186} INFO - Started process (PID=11947) to work on /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py
+[2025-09-17T18:31:12.096+0000] {processor.py:914} INFO - Processing file /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py for tasks to queue
+[2025-09-17T18:31:12.097+0000] {logging_mixin.py:190} INFO - [2025-09-17T18:31:12.097+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py
+[2025-09-17T18:31:12.105+0000] {processor.py:925} INFO - DAG(s) 'DYNAMIC_FILE_TO_DB_LOADER' retrieved from /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py
+[2025-09-17T18:31:12.119+0000] {logging_mixin.py:190} INFO - [2025-09-17T18:31:12.119+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-17T18:31:12.127+0000] {logging_mixin.py:190} INFO - [2025-09-17T18:31:12.127+0000] {dag.py:4180} INFO - Setting next_dagrun for DYNAMIC_FILE_TO_DB_LOADER to 2025-09-17 12:20:00+00:00, run_after=2025-09-17 12:40:00+00:00
+[2025-09-17T18:31:12.133+0000] {processor.py:208} INFO - Processing /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py took 0.040 seconds
+[2025-09-17T18:31:42.633+0000] {processor.py:186} INFO - Started process (PID=11968) to work on /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py
+[2025-09-17T18:31:42.633+0000] {processor.py:914} INFO - Processing file /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py for tasks to queue
+[2025-09-17T18:31:42.634+0000] {logging_mixin.py:190} INFO - [2025-09-17T18:31:42.634+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py
+[2025-09-17T18:31:42.642+0000] {processor.py:925} INFO - DAG(s) 'DYNAMIC_FILE_TO_DB_LOADER' retrieved from /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py
+[2025-09-17T18:31:42.654+0000] {logging_mixin.py:190} INFO - [2025-09-17T18:31:42.654+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-17T18:31:42.662+0000] {logging_mixin.py:190} INFO - [2025-09-17T18:31:42.662+0000] {dag.py:4180} INFO - Setting next_dagrun for DYNAMIC_FILE_TO_DB_LOADER to 2025-09-17 12:20:00+00:00, run_after=2025-09-17 12:40:00+00:00
+[2025-09-17T18:31:42.668+0000] {processor.py:208} INFO - Processing /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py took 0.038 seconds
+[2025-09-17T18:32:13.148+0000] {processor.py:186} INFO - Started process (PID=11989) to work on /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py
+[2025-09-17T18:32:13.148+0000] {processor.py:914} INFO - Processing file /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py for tasks to queue
+[2025-09-17T18:32:13.149+0000] {logging_mixin.py:190} INFO - [2025-09-17T18:32:13.149+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py
+[2025-09-17T18:32:13.156+0000] {processor.py:925} INFO - DAG(s) 'DYNAMIC_FILE_TO_DB_LOADER' retrieved from /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py
+[2025-09-17T18:32:13.170+0000] {logging_mixin.py:190} INFO - [2025-09-17T18:32:13.169+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-17T18:32:13.181+0000] {logging_mixin.py:190} INFO - [2025-09-17T18:32:13.181+0000] {dag.py:4180} INFO - Setting next_dagrun for DYNAMIC_FILE_TO_DB_LOADER to 2025-09-17 12:20:00+00:00, run_after=2025-09-17 12:40:00+00:00
+[2025-09-17T18:32:13.187+0000] {processor.py:208} INFO - Processing /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py took 0.042 seconds
+[2025-09-17T19:25:35.000+0000] {processor.py:186} INFO - Started process (PID=12010) to work on /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py
+[2025-09-17T19:25:35.000+0000] {processor.py:914} INFO - Processing file /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py for tasks to queue
+[2025-09-17T19:25:35.001+0000] {logging_mixin.py:190} INFO - [2025-09-17T19:25:35.001+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py
+[2025-09-17T19:25:35.014+0000] {processor.py:925} INFO - DAG(s) 'DYNAMIC_FILE_TO_DB_LOADER' retrieved from /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py
+[2025-09-17T19:25:35.029+0000] {logging_mixin.py:190} INFO - [2025-09-17T19:25:35.029+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-17T19:25:35.038+0000] {logging_mixin.py:190} INFO - [2025-09-17T19:25:35.038+0000] {dag.py:4180} INFO - Setting next_dagrun for DYNAMIC_FILE_TO_DB_LOADER to 2025-09-17 12:20:00+00:00, run_after=2025-09-17 12:40:00+00:00
+[2025-09-17T19:25:35.045+0000] {processor.py:208} INFO - Processing /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py took 0.048 seconds
+[2025-09-17T19:26:05.594+0000] {processor.py:186} INFO - Started process (PID=12031) to work on /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py
+[2025-09-17T19:26:05.594+0000] {processor.py:914} INFO - Processing file /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py for tasks to queue
+[2025-09-17T19:26:05.596+0000] {logging_mixin.py:190} INFO - [2025-09-17T19:26:05.596+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py
+[2025-09-17T19:26:05.610+0000] {processor.py:925} INFO - DAG(s) 'DYNAMIC_FILE_TO_DB_LOADER' retrieved from /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py
+[2025-09-17T19:26:05.625+0000] {logging_mixin.py:190} INFO - [2025-09-17T19:26:05.625+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-17T19:26:05.635+0000] {logging_mixin.py:190} INFO - [2025-09-17T19:26:05.634+0000] {dag.py:4180} INFO - Setting next_dagrun for DYNAMIC_FILE_TO_DB_LOADER to 2025-09-17 12:20:00+00:00, run_after=2025-09-17 12:40:00+00:00
+[2025-09-17T19:26:05.642+0000] {processor.py:208} INFO - Processing /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py took 0.052 seconds
+[2025-09-17T19:26:36.146+0000] {processor.py:186} INFO - Started process (PID=12052) to work on /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py
+[2025-09-17T19:26:36.147+0000] {processor.py:914} INFO - Processing file /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py for tasks to queue
+[2025-09-17T19:26:36.148+0000] {logging_mixin.py:190} INFO - [2025-09-17T19:26:36.148+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py
+[2025-09-17T19:26:36.163+0000] {processor.py:925} INFO - DAG(s) 'DYNAMIC_FILE_TO_DB_LOADER' retrieved from /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py
+[2025-09-17T19:26:36.179+0000] {logging_mixin.py:190} INFO - [2025-09-17T19:26:36.178+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-17T19:26:36.188+0000] {logging_mixin.py:190} INFO - [2025-09-17T19:26:36.188+0000] {dag.py:4180} INFO - Setting next_dagrun for DYNAMIC_FILE_TO_DB_LOADER to 2025-09-17 12:20:00+00:00, run_after=2025-09-17 12:40:00+00:00
+[2025-09-17T19:26:36.194+0000] {processor.py:208} INFO - Processing /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py took 0.051 seconds
+[2025-09-17T19:27:06.690+0000] {processor.py:186} INFO - Started process (PID=12073) to work on /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py
+[2025-09-17T19:27:06.690+0000] {processor.py:914} INFO - Processing file /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py for tasks to queue
+[2025-09-17T19:27:06.691+0000] {logging_mixin.py:190} INFO - [2025-09-17T19:27:06.691+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py
+[2025-09-17T19:27:06.698+0000] {processor.py:925} INFO - DAG(s) 'DYNAMIC_FILE_TO_DB_LOADER' retrieved from /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py
+[2025-09-17T19:27:06.711+0000] {logging_mixin.py:190} INFO - [2025-09-17T19:27:06.711+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-17T19:27:06.719+0000] {logging_mixin.py:190} INFO - [2025-09-17T19:27:06.719+0000] {dag.py:4180} INFO - Setting next_dagrun for DYNAMIC_FILE_TO_DB_LOADER to 2025-09-17 12:20:00+00:00, run_after=2025-09-17 12:40:00+00:00
+[2025-09-17T19:27:06.725+0000] {processor.py:208} INFO - Processing /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py took 0.039 seconds
+[2025-09-17T19:27:37.237+0000] {processor.py:186} INFO - Started process (PID=12094) to work on /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py
+[2025-09-17T19:27:37.238+0000] {processor.py:914} INFO - Processing file /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py for tasks to queue
+[2025-09-17T19:27:37.239+0000] {logging_mixin.py:190} INFO - [2025-09-17T19:27:37.239+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py
+[2025-09-17T19:27:37.247+0000] {processor.py:925} INFO - DAG(s) 'DYNAMIC_FILE_TO_DB_LOADER' retrieved from /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py
+[2025-09-17T19:27:37.260+0000] {logging_mixin.py:190} INFO - [2025-09-17T19:27:37.260+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-17T19:27:37.269+0000] {logging_mixin.py:190} INFO - [2025-09-17T19:27:37.269+0000] {dag.py:4180} INFO - Setting next_dagrun for DYNAMIC_FILE_TO_DB_LOADER to 2025-09-17 12:20:00+00:00, run_after=2025-09-17 12:40:00+00:00
+[2025-09-17T19:27:37.275+0000] {processor.py:208} INFO - Processing /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py took 0.040 seconds
+[2025-09-17T19:28:07.720+0000] {processor.py:186} INFO - Started process (PID=12115) to work on /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py
+[2025-09-17T19:28:07.720+0000] {processor.py:914} INFO - Processing file /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py for tasks to queue
+[2025-09-17T19:28:07.721+0000] {logging_mixin.py:190} INFO - [2025-09-17T19:28:07.721+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py
+[2025-09-17T19:28:07.728+0000] {processor.py:925} INFO - DAG(s) 'DYNAMIC_FILE_TO_DB_LOADER' retrieved from /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py
+[2025-09-17T19:28:07.740+0000] {logging_mixin.py:190} INFO - [2025-09-17T19:28:07.740+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-17T19:28:07.749+0000] {logging_mixin.py:190} INFO - [2025-09-17T19:28:07.749+0000] {dag.py:4180} INFO - Setting next_dagrun for DYNAMIC_FILE_TO_DB_LOADER to 2025-09-17 12:20:00+00:00, run_after=2025-09-17 12:40:00+00:00
+[2025-09-17T19:28:07.755+0000] {processor.py:208} INFO - Processing /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py took 0.038 seconds
+[2025-09-17T19:28:38.285+0000] {processor.py:186} INFO - Started process (PID=12134) to work on /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py
+[2025-09-17T19:28:38.285+0000] {processor.py:914} INFO - Processing file /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py for tasks to queue
+[2025-09-17T19:28:38.287+0000] {logging_mixin.py:190} INFO - [2025-09-17T19:28:38.286+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py
+[2025-09-17T19:28:38.297+0000] {processor.py:925} INFO - DAG(s) 'DYNAMIC_FILE_TO_DB_LOADER' retrieved from /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py
+[2025-09-17T19:28:38.315+0000] {logging_mixin.py:190} INFO - [2025-09-17T19:28:38.315+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-17T19:28:38.328+0000] {logging_mixin.py:190} INFO - [2025-09-17T19:28:38.328+0000] {dag.py:4180} INFO - Setting next_dagrun for DYNAMIC_FILE_TO_DB_LOADER to 2025-09-17 12:20:00+00:00, run_after=2025-09-17 12:40:00+00:00
+[2025-09-17T19:28:38.335+0000] {processor.py:208} INFO - Processing /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py took 0.055 seconds
+[2025-09-17T19:29:09.023+0000] {processor.py:186} INFO - Started process (PID=12157) to work on /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py
+[2025-09-17T19:29:09.024+0000] {processor.py:914} INFO - Processing file /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py for tasks to queue
+[2025-09-17T19:29:09.025+0000] {logging_mixin.py:190} INFO - [2025-09-17T19:29:09.024+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py
+[2025-09-17T19:29:09.033+0000] {processor.py:925} INFO - DAG(s) 'DYNAMIC_FILE_TO_DB_LOADER' retrieved from /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py
+[2025-09-17T19:29:09.047+0000] {logging_mixin.py:190} INFO - [2025-09-17T19:29:09.046+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-17T19:29:09.056+0000] {logging_mixin.py:190} INFO - [2025-09-17T19:29:09.056+0000] {dag.py:4180} INFO - Setting next_dagrun for DYNAMIC_FILE_TO_DB_LOADER to 2025-09-17 12:20:00+00:00, run_after=2025-09-17 12:40:00+00:00
+[2025-09-17T19:29:09.063+0000] {processor.py:208} INFO - Processing /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py took 0.043 seconds
+[2025-09-17T19:29:39.512+0000] {processor.py:186} INFO - Started process (PID=12178) to work on /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py
+[2025-09-17T19:29:39.513+0000] {processor.py:914} INFO - Processing file /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py for tasks to queue
+[2025-09-17T19:29:39.514+0000] {logging_mixin.py:190} INFO - [2025-09-17T19:29:39.514+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py
+[2025-09-17T19:29:39.523+0000] {processor.py:925} INFO - DAG(s) 'DYNAMIC_FILE_TO_DB_LOADER' retrieved from /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py
+[2025-09-17T19:29:39.539+0000] {logging_mixin.py:190} INFO - [2025-09-17T19:29:39.538+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-17T19:29:39.548+0000] {logging_mixin.py:190} INFO - [2025-09-17T19:29:39.548+0000] {dag.py:4180} INFO - Setting next_dagrun for DYNAMIC_FILE_TO_DB_LOADER to 2025-09-17 12:20:00+00:00, run_after=2025-09-17 12:40:00+00:00
+[2025-09-17T19:29:39.554+0000] {processor.py:208} INFO - Processing /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py took 0.045 seconds
+[2025-09-17T19:30:10.029+0000] {processor.py:186} INFO - Started process (PID=12199) to work on /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py
+[2025-09-17T19:30:10.029+0000] {processor.py:914} INFO - Processing file /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py for tasks to queue
+[2025-09-17T19:30:10.030+0000] {logging_mixin.py:190} INFO - [2025-09-17T19:30:10.030+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py
+[2025-09-17T19:30:10.040+0000] {processor.py:925} INFO - DAG(s) 'DYNAMIC_FILE_TO_DB_LOADER' retrieved from /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py
+[2025-09-17T19:30:10.056+0000] {logging_mixin.py:190} INFO - [2025-09-17T19:30:10.056+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-17T19:30:10.067+0000] {logging_mixin.py:190} INFO - [2025-09-17T19:30:10.067+0000] {dag.py:4180} INFO - Setting next_dagrun for DYNAMIC_FILE_TO_DB_LOADER to 2025-09-17 12:20:00+00:00, run_after=2025-09-17 12:40:00+00:00
+[2025-09-17T19:30:10.074+0000] {processor.py:208} INFO - Processing /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py took 0.049 seconds
+[2025-09-17T20:52:05.021+0000] {processor.py:186} INFO - Started process (PID=12220) to work on /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py
+[2025-09-17T20:52:05.021+0000] {processor.py:914} INFO - Processing file /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py for tasks to queue
+[2025-09-17T20:52:05.022+0000] {logging_mixin.py:190} INFO - [2025-09-17T20:52:05.022+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py
+[2025-09-17T20:52:05.032+0000] {processor.py:925} INFO - DAG(s) 'DYNAMIC_FILE_TO_DB_LOADER' retrieved from /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py
+[2025-09-17T20:52:05.046+0000] {logging_mixin.py:190} INFO - [2025-09-17T20:52:05.046+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-17T20:52:05.055+0000] {logging_mixin.py:190} INFO - [2025-09-17T20:52:05.054+0000] {dag.py:4180} INFO - Setting next_dagrun for DYNAMIC_FILE_TO_DB_LOADER to 2025-09-17 12:20:00+00:00, run_after=2025-09-17 12:40:00+00:00
+[2025-09-17T20:52:05.061+0000] {processor.py:208} INFO - Processing /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py took 0.043 seconds
+[2025-09-17T22:03:34.698+0000] {processor.py:186} INFO - Started process (PID=12241) to work on /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py
+[2025-09-17T22:03:34.698+0000] {processor.py:914} INFO - Processing file /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py for tasks to queue
+[2025-09-17T22:03:34.699+0000] {logging_mixin.py:190} INFO - [2025-09-17T22:03:34.699+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py
+[2025-09-17T22:03:34.710+0000] {processor.py:925} INFO - DAG(s) 'DYNAMIC_FILE_TO_DB_LOADER' retrieved from /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py
+[2025-09-17T22:03:34.727+0000] {logging_mixin.py:190} INFO - [2025-09-17T22:03:34.726+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-17T22:03:34.739+0000] {logging_mixin.py:190} INFO - [2025-09-17T22:03:34.739+0000] {dag.py:4180} INFO - Setting next_dagrun for DYNAMIC_FILE_TO_DB_LOADER to 2025-09-17 12:20:00+00:00, run_after=2025-09-17 12:40:00+00:00
+[2025-09-17T22:03:34.746+0000] {processor.py:208} INFO - Processing /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py took 0.051 seconds
+[2025-09-17T22:30:57.598+0000] {processor.py:186} INFO - Started process (PID=12262) to work on /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py
+[2025-09-17T22:30:57.598+0000] {processor.py:914} INFO - Processing file /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py for tasks to queue
+[2025-09-17T22:30:57.599+0000] {logging_mixin.py:190} INFO - [2025-09-17T22:30:57.599+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py
+[2025-09-17T22:30:57.607+0000] {processor.py:925} INFO - DAG(s) 'DYNAMIC_FILE_TO_DB_LOADER' retrieved from /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py
+[2025-09-17T22:30:57.623+0000] {logging_mixin.py:190} INFO - [2025-09-17T22:30:57.623+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-17T22:30:57.633+0000] {logging_mixin.py:190} INFO - [2025-09-17T22:30:57.633+0000] {dag.py:4180} INFO - Setting next_dagrun for DYNAMIC_FILE_TO_DB_LOADER to 2025-09-17 12:20:00+00:00, run_after=2025-09-17 12:40:00+00:00
+[2025-09-17T22:30:57.640+0000] {processor.py:208} INFO - Processing /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py took 0.046 seconds
+[2025-09-17T23:21:11.698+0000] {processor.py:186} INFO - Started process (PID=12283) to work on /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py
+[2025-09-17T23:21:11.699+0000] {processor.py:914} INFO - Processing file /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py for tasks to queue
+[2025-09-17T23:21:11.700+0000] {logging_mixin.py:190} INFO - [2025-09-17T23:21:11.700+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py
+[2025-09-17T23:21:11.709+0000] {processor.py:925} INFO - DAG(s) 'DYNAMIC_FILE_TO_DB_LOADER' retrieved from /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py
+[2025-09-17T23:21:11.723+0000] {logging_mixin.py:190} INFO - [2025-09-17T23:21:11.722+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-17T23:21:11.731+0000] {logging_mixin.py:190} INFO - [2025-09-17T23:21:11.731+0000] {dag.py:4180} INFO - Setting next_dagrun for DYNAMIC_FILE_TO_DB_LOADER to 2025-09-17 12:20:00+00:00, run_after=2025-09-17 12:40:00+00:00
+[2025-09-17T23:21:11.738+0000] {processor.py:208} INFO - Processing /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/airflow_dynamic_file_to_db_loader.py took 0.042 seconds

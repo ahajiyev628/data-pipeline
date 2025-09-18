@@ -1881,3 +1881,59 @@
 [2025-09-14T18:13:24.415+0000] {logging_mixin.py:190} INFO - [2025-09-14T18:13:24.415+0000] {dag.py:3239} INFO - Sync 1 DAGs
 [2025-09-14T18:13:24.427+0000] {logging_mixin.py:190} INFO - [2025-09-14T18:13:24.427+0000] {dag.py:4180} INFO - Setting next_dagrun for bronze_layer_ingestion to None, run_after=None
 [2025-09-14T18:13:24.443+0000] {processor.py:208} INFO - Processing /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/bronze.py took 0.092 seconds
+[2025-09-14T18:13:54.809+0000] {processor.py:186} INFO - Started process (PID=2131) to work on /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/bronze.py
+[2025-09-14T18:13:54.809+0000] {processor.py:914} INFO - Processing file /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/bronze.py for tasks to queue
+[2025-09-14T18:13:54.811+0000] {logging_mixin.py:190} INFO - [2025-09-14T18:13:54.811+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/bronze.py
+[2025-09-14T18:13:54.828+0000] {processor.py:925} INFO - DAG(s) 'bronze_layer_ingestion' retrieved from /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/bronze.py
+[2025-09-14T18:13:54.844+0000] {logging_mixin.py:190} INFO - [2025-09-14T18:13:54.844+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-14T18:13:54.851+0000] {logging_mixin.py:190} INFO - [2025-09-14T18:13:54.851+0000] {dag.py:4180} INFO - Setting next_dagrun for bronze_layer_ingestion to None, run_after=None
+[2025-09-14T18:13:54.864+0000] {processor.py:208} INFO - Processing /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/bronze.py took 0.060 seconds
+[2025-09-14T18:14:25.268+0000] {processor.py:186} INFO - Started process (PID=2152) to work on /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/bronze.py
+[2025-09-14T18:14:25.269+0000] {processor.py:914} INFO - Processing file /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/bronze.py for tasks to queue
+[2025-09-14T18:14:25.272+0000] {logging_mixin.py:190} INFO - [2025-09-14T18:14:25.271+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/bronze.py
+[2025-09-14T18:14:25.283+0000] {processor.py:925} INFO - DAG(s) 'bronze_layer_ingestion' retrieved from /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/bronze.py
+[2025-09-14T18:14:25.302+0000] {logging_mixin.py:190} INFO - [2025-09-14T18:14:25.302+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-14T18:14:25.312+0000] {logging_mixin.py:190} INFO - [2025-09-14T18:14:25.312+0000] {dag.py:4180} INFO - Setting next_dagrun for bronze_layer_ingestion to None, run_after=None
+[2025-09-14T18:14:25.324+0000] {processor.py:208} INFO - Processing /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/bronze.py took 0.061 seconds
+[2025-09-14T18:46:32.444+0000] {processor.py:186} INFO - Started process (PID=2172) to work on /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/bronze.py
+[2025-09-14T18:46:32.445+0000] {processor.py:914} INFO - Processing file /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/bronze.py for tasks to queue
+[2025-09-14T18:46:32.449+0000] {logging_mixin.py:190} INFO - [2025-09-14T18:46:32.448+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/bronze.py
+[2025-09-14T18:46:32.468+0000] {processor.py:925} INFO - DAG(s) 'bronze_layer_ingestion' retrieved from /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/bronze.py
+[2025-09-14T18:46:32.496+0000] {logging_mixin.py:190} INFO - [2025-09-14T18:46:32.496+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-14T18:46:32.511+0000] {logging_mixin.py:190} INFO - [2025-09-14T18:46:32.511+0000] {dag.py:4180} INFO - Setting next_dagrun for bronze_layer_ingestion to None, run_after=None
+[2025-09-14T18:46:32.525+0000] {processor.py:208} INFO - Processing /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/bronze.py took 0.088 seconds
+[2025-09-14T19:19:42.808+0000] {processor.py:186} INFO - Started process (PID=2194) to work on /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/bronze.py
+[2025-09-14T19:19:42.811+0000] {processor.py:914} INFO - Processing file /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/bronze.py for tasks to queue
+[2025-09-14T19:19:42.812+0000] {logging_mixin.py:190} INFO - [2025-09-14T19:19:42.812+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/bronze.py
+[2025-09-14T19:19:42.824+0000] {processor.py:925} INFO - DAG(s) 'bronze_layer_ingestion' retrieved from /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/bronze.py
+[2025-09-14T19:19:42.844+0000] {logging_mixin.py:190} INFO - [2025-09-14T19:19:42.844+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-14T19:19:42.852+0000] {logging_mixin.py:190} INFO - [2025-09-14T19:19:42.852+0000] {dag.py:4180} INFO - Setting next_dagrun for bronze_layer_ingestion to None, run_after=None
+[2025-09-14T19:19:42.867+0000] {processor.py:208} INFO - Processing /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/bronze.py took 0.063 seconds
+[2025-09-14T20:06:24.010+0000] {processor.py:186} INFO - Started process (PID=2215) to work on /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/bronze.py
+[2025-09-14T20:06:24.011+0000] {processor.py:914} INFO - Processing file /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/bronze.py for tasks to queue
+[2025-09-14T20:06:24.013+0000] {logging_mixin.py:190} INFO - [2025-09-14T20:06:24.013+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/bronze.py
+[2025-09-14T20:06:24.026+0000] {processor.py:925} INFO - DAG(s) 'bronze_layer_ingestion' retrieved from /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/bronze.py
+[2025-09-14T20:06:24.052+0000] {logging_mixin.py:190} INFO - [2025-09-14T20:06:24.051+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-14T20:06:24.064+0000] {logging_mixin.py:190} INFO - [2025-09-14T20:06:24.064+0000] {dag.py:4180} INFO - Setting next_dagrun for bronze_layer_ingestion to None, run_after=None
+[2025-09-14T20:06:24.078+0000] {processor.py:208} INFO - Processing /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/bronze.py took 0.074 seconds
+[2025-09-14T20:49:02.670+0000] {processor.py:186} INFO - Started process (PID=2236) to work on /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/bronze.py
+[2025-09-14T20:49:02.671+0000] {processor.py:914} INFO - Processing file /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/bronze.py for tasks to queue
+[2025-09-14T20:49:02.674+0000] {logging_mixin.py:190} INFO - [2025-09-14T20:49:02.674+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/bronze.py
+[2025-09-14T20:49:02.690+0000] {processor.py:925} INFO - DAG(s) 'bronze_layer_ingestion' retrieved from /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/bronze.py
+[2025-09-14T20:49:02.714+0000] {logging_mixin.py:190} INFO - [2025-09-14T20:49:02.714+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-14T20:49:02.724+0000] {logging_mixin.py:190} INFO - [2025-09-14T20:49:02.724+0000] {dag.py:4180} INFO - Setting next_dagrun for bronze_layer_ingestion to None, run_after=None
+[2025-09-14T20:49:02.739+0000] {processor.py:208} INFO - Processing /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/bronze.py took 0.092 seconds
+[2025-09-14T21:48:01.188+0000] {processor.py:186} INFO - Started process (PID=2257) to work on /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/bronze.py
+[2025-09-14T21:48:01.191+0000] {processor.py:914} INFO - Processing file /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/bronze.py for tasks to queue
+[2025-09-14T21:48:01.195+0000] {logging_mixin.py:190} INFO - [2025-09-14T21:48:01.194+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/bronze.py
+[2025-09-14T21:48:01.207+0000] {processor.py:925} INFO - DAG(s) 'bronze_layer_ingestion' retrieved from /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/bronze.py
+[2025-09-14T21:48:01.226+0000] {logging_mixin.py:190} INFO - [2025-09-14T21:48:01.226+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-14T21:48:01.239+0000] {logging_mixin.py:190} INFO - [2025-09-14T21:48:01.239+0000] {dag.py:4180} INFO - Setting next_dagrun for bronze_layer_ingestion to None, run_after=None
+[2025-09-14T21:48:01.249+0000] {processor.py:208} INFO - Processing /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/bronze.py took 0.073 seconds
+[2025-09-14T23:06:43.208+0000] {processor.py:186} INFO - Started process (PID=2278) to work on /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/bronze.py
+[2025-09-14T23:06:43.212+0000] {processor.py:914} INFO - Processing file /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/bronze.py for tasks to queue
+[2025-09-14T23:06:43.228+0000] {logging_mixin.py:190} INFO - [2025-09-14T23:06:43.227+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/bronze.py
+[2025-09-14T23:06:43.245+0000] {processor.py:925} INFO - DAG(s) 'bronze_layer_ingestion' retrieved from /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/bronze.py
+[2025-09-14T23:06:43.268+0000] {logging_mixin.py:190} INFO - [2025-09-14T23:06:43.267+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-14T23:06:43.277+0000] {logging_mixin.py:190} INFO - [2025-09-14T23:06:43.277+0000] {dag.py:4180} INFO - Setting next_dagrun for bronze_layer_ingestion to None, run_after=None
+[2025-09-14T23:06:43.286+0000] {processor.py:208} INFO - Processing /opt/airflow/code_base/airflow_dynamic_file_to_db_loader/dags/bronze.py took 0.084 seconds
